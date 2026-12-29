@@ -1,3 +1,14 @@
+# Subject of this python script: Arithmetic Operators
+# Authored by: Tehreem Shehzad
+# Where to contact: tehshzd@gmail.com OR https://github.com/tehshzd
+
+
+# Arithmetic Operators: Arithmetic operators are used to perform mathematical calculations in Python. They allow us to perform addition, 
+#  subtraction, multiplication, division, find remainders, and calculate powers.
+
+
+
+
 # print(3+5)
 # print(10-2) 
 # print(4*2) 
